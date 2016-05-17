@@ -13,12 +13,12 @@
 | [chat][#chat]         | cha, ch                |
 | [tell][#tell]         | tel, tl, te            |
 | [god][#god]           | gd, go                 |
-| vanished              | vanish, van, va        |
-| see                   | none                   |
-| auto                  | none                   |
-| ping                  | none                   |
-| notify                | none                   |
-| online                | none                   |
+| [vanished][#vanished] | vanish, van, va        |
+| [see][#see]           | none                   |
+| [auto][#auto]         | none                   |
+| [ping][#ping]         | none                   |
+| [notify][#notify]     | none                   |
+| [online][#online]     | none                   |
 
 ### pickup
 * Default value: **false** (-pickup)
