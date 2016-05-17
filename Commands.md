@@ -1,24 +1,24 @@
 ## Flags
 
-| Full name           | Prefixes               | 
-| ------------------- | ---------------------- | 
-| [pickup][#pickup]   | pick, pic, pck, pi     | 
-| drop                | dro, drp, dr           | 
-| damage              | dam, dmg, dm, da       | 
-| target              | targ, tar, tgt, tg, ta |
-| interact            | inter, int, in         | 
-| attack              | attac, att, at         |
-| bypass              | byp, by, bp            |
-| cmd                 | command, cm            |
-| chat                | cha, ch                |
-| tell                | tel, tl, te            |
-| god                 | gd, go                 |
-| vanished            | vanish, van, va        |
-| see                 | none                   |
-| auto                | none                   |
-| ping                | none                   |
-| notify              | none                   |
-| online              | none                   |
+| Full name             | Prefixes               | 
+| --------------------- | ---------------------- | 
+| [pickup][#pickup]     | pick, pic, pck, pi     | 
+| [drop][#drop]         | dro, drp, dr           | 
+| [damage][#damage]     | dam, dmg, dm, da       | 
+| [target][#target]     | targ, tar, tgt, tg, ta |
+| [interact][#interact] | inter, int, in         | 
+| [attack][#attack]     | attac, att, at         |
+| [bypass][#bypass]     | byp, by, bp            |
+| [cmd][#cmd]           | command, cm            |
+| [chat][#chat]         | cha, ch                |
+| [tell][#tell]         | tel, tl, te            |
+| [god][#god]           | gd, go                 |
+| vanished              | vanish, van, va        |
+| see                   | none                   |
+| auto                  | none                   |
+| ping                  | none                   |
+| notify                | none                   |
+| online                | none                   |
 
 ### pickup
 * Default value: **false** (-pickup)
@@ -106,3 +106,19 @@
 * Description: If set, fake join/leave messages are suppressed and suppression of actual join/leave messages is bypassed.
 
 [#pickup]: https://github.com/shindouj/SimplyVanish/wiki/Commands#pickup
+[#drop]: https://github.com/shindouj/SimplyVanish/wiki/Commands#drop
+[#damage]: https://github.com/shindouj/SimplyVanish/wiki/Commands#damage
+[#target]: https://github.com/shindouj/SimplyVanish/wiki/Commands#target
+[#interact]: https://github.com/shindouj/SimplyVanish/wiki/Commands#interact
+[#attack]: https://github.com/shindouj/SimplyVanish/wiki/Commands#attack
+[#bypass]: https://github.com/shindouj/SimplyVanish/wiki/Commands#bypass
+[#cmd]: https://github.com/shindouj/SimplyVanish/wiki/Commands#cmd
+[#chat]: https://github.com/shindouj/SimplyVanish/wiki/Commands#chat
+[#tell]: https://github.com/shindouj/SimplyVanish/wiki/Commands#tell
+[#god]: https://github.com/shindouj/SimplyVanish/wiki/Commands#god
+[#vanished]: https://github.com/shindouj/SimplyVanish/wiki/Commands#vanished
+[#see]: https://github.com/shindouj/SimplyVanish/wiki/Commands#see
+[#auto]: https://github.com/shindouj/SimplyVanish/wiki/Commands#auto
+[#ping]: https://github.com/shindouj/SimplyVanish/wiki/Commands#ping
+[#notify]: https://github.com/shindouj/SimplyVanish/wiki/Commands#notify
+[#online]: https://github.com/shindouj/SimplyVanish/wiki/Commands#online
