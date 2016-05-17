@@ -2,7 +2,7 @@
 
 | Full name           | Prefixes               | 
 | ------------------- | ---------------------- | 
-| [[pickup|###pickup]]  | pick, pic, pck, pi     | 
+| [pickup][#pickup]   | pick, pic, pck, pi     | 
 | drop                | dro, drp, dr           | 
 | damage              | dam, dmg, dm, da       | 
 | target              | targ, tar, tgt, tg, ta |
@@ -104,3 +104,5 @@
 * Default value: **false** (-online)
 * Changeable: yes
 * Description: If set, fake join/leave messages are suppressed and suppression of actual join/leave messages is bypassed.
+
+[#pickup]: https://github.com/shindouj/SimplyVanish/wiki/Commands#pickup
