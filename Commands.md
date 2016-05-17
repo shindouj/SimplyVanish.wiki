@@ -2,7 +2,7 @@
 
 | Full name           | Prefixes               | 
 | ------------------- | ---------------------- | 
-| [[pickup|#pickup]]  | pick, pic, pck, pi     | 
+| [[pickup|###pickup]]  | pick, pic, pck, pi     | 
 | drop                | dro, drp, dr           | 
 | damage              | dam, dmg, dm, da       | 
 | target              | targ, tar, tgt, tg, ta |
