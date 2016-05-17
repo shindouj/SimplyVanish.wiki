@@ -1,24 +1,24 @@
 ## Flags
 
-| Full name | Prefixes               | 
-| --------- | ---------------------- | 
-| pickup    | pick, pic, pck, pi     | 
-| drop      | dro, drp, dr           | 
-| damage    | dam, dmg, dm, da       | 
-| target    | targ, tar, tgt, tg, ta |
-| interact  | inter, int, in         | 
-| attack    | attac, att, at         |
-| bypass    | byp, by, bp            |
-| cmd       | command, cm            |
-| chat      | cha, ch                |
-| tell      | tel, tl, te            |
-| god       | gd, go                 |
-| vanished  | vanish, van, va        |
-| see       | none                   |
-| auto      | none                   |
-| ping      | none                   |
-| notify    | none                   |
-| online    | none                   |
+| Full name           | Prefixes               | 
+| ------------------- | ---------------------- | 
+| [[pickup|pickup]]   | pick, pic, pck, pi     | 
+| drop                | dro, drp, dr           | 
+| damage              | dam, dmg, dm, da       | 
+| target              | targ, tar, tgt, tg, ta |
+| interact            | inter, int, in         | 
+| attack              | attac, att, at         |
+| bypass              | byp, by, bp            |
+| cmd                 | command, cm            |
+| chat                | cha, ch                |
+| tell                | tel, tl, te            |
+| god                 | gd, go                 |
+| vanished            | vanish, van, va        |
+| see                 | none                   |
+| auto                | none                   |
+| ping                | none                   |
+| notify              | none                   |
+| online              | none                   |
 
 ### pickup
 * Default value: **false** (-pickup)
