@@ -1,14 +1,32 @@
 ## Flags
 
-| Full name | Prefixes               | Description               |
-| --------- | ---------------------- | ------------------------- |
-| pickup    | pick, pic, pck, pi     | Ability to pick up items. |
-| drop      | dro, drp, dr           | Ability to drop items.    |
-| damage    | dam, dmg, dm, da       | Ability to take damage.   |
-| target    | targ, tar, tgt, tg, ta | Allow mobs to target you. |
+| Full name | Prefixes               | 
+| --------- | ---------------------- | 
+| pickup    | pick, pic, pck, pi     | 
+| drop      | dro, drp, dr           | 
+| damage    | dam, dmg, dm, da       | 
+| target    | targ, tar, tgt, tg, ta |
 | interact  | inter, int, in         | 
 | attack    | attac, att, at         |
 | bypass    | byp, by, bp            |
-| cmd       | command, cm            |
+| command   | cmd, cm                |
 | chat      | cha, ch                |
 | tell      | tel, tl, te            |
+| god       | gd, go                 |
+| vanished  | vanish, van, va        |
+| see       | none                   |
+| auto      | none                   |
+| ping      | none                   |
+| notify    | none                   |
+| online    | none                   |
+
+### pickup
+* Default value: **false** (-pickup)
+* Description: Player wants to be able to pick up items. Does not fully work for experience orbs.
+
+### drop
+* Default value: **false** (-drop)
+* Description: Players wants to be able to drop items.
+
+### damage
+* Default value: 
